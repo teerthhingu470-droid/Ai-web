@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Image Enhancer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>AI Image Enhancer</h1>
+            <p>Remove blur and upscale your images instantly.</p>
+        </div>
+
+        <div class="upload-area" id="drop-zone">
+            <i class="fas fa-cloud-upload-alt"></i>
+            <h3>Drag & Drop or Click to Upload</h3>
+            <p>Supports JPG, PNG</p>
+            <input type="file" id="file-input" accept="image/*" hidden>
+        </div>
+
+        <div class="preview-container" id="preview-container" style="display: none;">
+            <div class="image-wrapper">
+                <img id="uploaded-image" src="" alt="Uploaded Image">
+                <div class="badge original">Original</div>
+            </div>
+            
+            <div class="arrow">
+                <i class="fas fa-arrow-right"></i>
+            </div>
+
+            <div class="image-wrapper">
+                <img id="result-image" src="" alt="Result Image">
+                <div class="badge enhanced">AI Enhanced</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="enhance-btn" class="btn primary" disabled>
+                <i class="fas fa-magic"></i> Enhance Image
+            </button>
+            <button id="download-btn" class="btn secondary" disabled>
+                <i class="fas fa-download"></i> Download
+            </button>
+        </div>
+
+        <!-- Loader -->
+        <div class="loader" id="loader">
+            <div class="spinner"></div>
+            <p>AI is analyzing and upscaling...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
